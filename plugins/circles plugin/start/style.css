@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+}
+
+.wrapper {
+    padding: 1rem;
+}
+
+.circle {
+    display: inline-block;
+    width: 100%;
+    margin: 0 ;
+    align-self: center;
+}
+
+.circle__el {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 0;
+    padding-bottom: 100%;
+}
+
+.circle__el span {
+    position: absolute;
+    display: block;
+    border: 2px solid rgba(0, 0, 0, .1);
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.circle__highlight {
+    border: 1px solid rgba(0, 0, 0, .5);
+}
+
+.circle__fill {
+    border: none;
+}
+
+/* NEW CSS */
+
+.container {
+    display: flex;
+    gap: 20px;
+    margin: 2rem 0;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+.card {
+    border: 1px solid #000;
+    width: 280px;
+}
+.card h2 {
+    margin: 0;
+    font-size: 18px;
+    padding: 15px 0;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 1px solid #000;
+}
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    border-top: 1px solid #000;
+}
+.info div:first-child {
+    border-right: 1px solid #000;
+}
+p {
+    margin: 8px;
+}

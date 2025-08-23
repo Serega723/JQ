@@ -1,0 +1,42 @@
+[
+  {
+    "schoolName": "Greenwood High School",
+    "allPlaces": 500,
+    "filledPlaces": 134
+  },
+  {
+    "schoolName": "Riverside Academy",
+    "allPlaces": 300,
+    "filledPlaces": 170
+  },
+  {
+    "schoolName": "Lakeside International School",
+    "allPlaces": 420,
+    "filledPlaces": 200
+  },
+  {
+    "schoolName": "Hillcrest Public School",
+    "allPlaces": 280,
+    "filledPlaces": 50
+  },
+  {
+    "schoolName": "Sunnydale Elementary",
+    "allPlaces": 350,
+    "filledPlaces": 299
+  },
+  {
+    "schoolName": "Maple Leaf Grammar School",
+    "allPlaces": 600,
+    "filledPlaces": 300
+  },
+  {
+    "schoolName": "Evergreen Secondary School",
+    "allPlaces": 450,
+    "filledPlaces": 321
+  },
+  {
+    "schoolName": "Brookfield Academy",
+    "allPlaces": 320,
+    "filledPlaces": 300
+  }
+]
